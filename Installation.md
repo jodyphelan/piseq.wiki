@@ -16,7 +16,7 @@ Old bowtie from apt
 apt-get install bowtie
 ```
 
-# Kallisto
+# Kallisto - not working!
 Install hdf5 library v0.43.0
 ```
 ./configure --prefix /usr/local
@@ -28,4 +28,9 @@ make install
 
 ```
 apt-get install minia
+```
+
+# mummer
+```
+apt-get install mummer
 ```
