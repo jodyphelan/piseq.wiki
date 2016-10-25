@@ -1,6 +1,6 @@
 # SAMtools/BCFtools
 
-Samtools 1.3.x installed no problem
+Samtools 1.3.x installed no problem from source
 
 # BWA
 
@@ -24,3 +24,8 @@ make
 make install
 ```
 
+# Minia
+
+```
+apt-get install minia
+```
